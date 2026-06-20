@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #F7FAFC;
+  --ink: #1B2A3A;
+  --ink-soft: #5A6B7D;
+  --blue-deep: #1B3A6B;
+  --blue-deep-dark: #15294F;
+  --blue: #3B6FD6;
+  --blue-soft: #EEF3FA;
+  --gold: #C9A24B;
+  --line: #DCE6F0;
+  --white: #FFFFFF;
+  --brick: #B5473D;
+  --brick-soft: rgba(181, 71, 61, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  background-image:
+    radial-gradient(circle at 8% 4%, rgba(59,111,214,0.06), transparent 40%),
+    radial-gradient(circle at 92% 96%, rgba(27,58,107,0.06), transparent 45%);
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+}
+
+h1, h2, h3 {
+  font-family: 'Fraunces', serif;
+}
+
+input:focus, select:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+  border-color: var(--blue) !important;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--blue-deep);
+  outline-offset: 2px;
+}
